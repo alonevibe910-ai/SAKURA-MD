@@ -543,11 +543,14 @@ async function connectToWA(sessionData) {
 ┃
 ╰━━━〔 🌸 *SAKURA MD* 🌸 〕━━━╯
 
-╭─「 👑 *CREATED BY* 」
-│  *ESHAN PERERA*
-│  *KAVINDA DHANANJAYA*
+╭「 👑 OWNERS 」
+│  ESHAN PERERA
+│  KAVINDA DHANANJAYA
 ╰─────────────────
-> © SAKURA MD | 2027`;
+
+╭「 🥂 Tech & Money Moving 」
+│ © Pᴀɴᴅᴀ Hᴏʟᴅɪɴɢ'ꜱ (  Pᴠᴛ )  Lᴛᴅ 
+╰─────────────────`;
                 await zanta.sendMessage(decodeJid(zanta.user.id), {
                     image: { url: "https://up6.cc/2027/01/179882323637111.jpeg" },
                     caption: connectionMessage,
