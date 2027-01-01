@@ -190,19 +190,9 @@ cmd(
     },
     async (zanta, mek, m, { from, reply, userSettings }) => {
         try {
-            const settings = userSettings || global.CURRENT_BOT_SETTINGS || {};
-            const botName =
-                settings.botName || config.DEFAULT_BOT_NAME || "ＳＡＫＵＲＡ-ＭＤ";
-
-            let logoRes = await axios.get(
-                "https://up6.cc/2026/11/179596013218481.jpeg",
-                { responseType: "arraybuffer" },
-            );
-            let logoBuffer = Buffer.from(logoRes.data, "binary");
-
             let ownerMsg = `╭━〔 👑 𝐒𝐀𝐊𝐔𝐑𝐀 - 𝐎𝐖𝐍𝐄𝐑𝐒 〕━╮
 
-🌸 *𝐁𝐨𝐭:* ${botName.toUpperCase()}
+🌸 *𝐁𝐨𝐭:* 𝐒𝐀𝐊𝐔𝐑𝐀 - 𝐌𝐃
 
 ╭─「 👑 𝐎𝐖𝐍𝐄𝐑 𝟎𝟏 」
 │
@@ -226,10 +216,7 @@ cmd(
 
             await zanta.sendMessage(
                 from,
-                {
-                    image: logoBuffer,
-                    caption: ownerMsg,
-                },
+                { text: ownerMsg },
                 { quoted: mek },
             );
         } catch (e) {
