@@ -538,6 +538,10 @@ async function connectToWA(sessionData) {
 ┃  📜 Menu එක බලන්න
 ┃  *${currentPrefix}menu* කියලා type කරන්න
 ┃
+┃ ⚙️ web setting pannel login key /Use > .webpass YourPassword 
+┃ 
+┃  Eg: webpass 1234
+┃ 
 ┃  ありがとうございます
 ┃  Arigatou Gozaimasu 🙏
 ┃
