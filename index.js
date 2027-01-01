@@ -538,10 +538,6 @@ async function connectToWA(sessionData) {
 ┃  📜 Menu එක බලන්න
 ┃  *${currentPrefix}menu* කියලා type කරන්න
 ┃
-┃  📢 *SAKURA MD Newsletter*
-┃  👇 *View Channel*
-┃  https://whatsapp.com/channel/0029VbEWJ2MHgZWedWpuHd1y
-┃
 ┃  ありがとうございます
 ┃  Arigatou Gozaimasu 🙏
 ┃
@@ -553,7 +549,7 @@ async function connectToWA(sessionData) {
 ╰─────────────────
 > © SAKURA MD | 2027`;
                 await zanta.sendMessage(decodeJid(zanta.user.id), {
-                    image: { url: "https://up6.cc/2027/01/179881169896291.jpeg" },
+                    image: { url: "https://up6.cc/2027/01/179882323637111.jpeg" },
                     caption: connectionMessage,
                     contextInfo: {
                         forwardingScore: 999,
